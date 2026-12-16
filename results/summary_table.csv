@@ -1,0 +1,18 @@
+scope,method,n_topics,coherence_cv,time_sec
+global_6k,NMF+TF-IDF,8,0.591,0.7
+global_6k,TF-IDF+KMeans,8,0.613,0.5
+global_6k,LDA(sklearn)+BoW,8,0.559,5.7
+global_6k,NMF+TF-IDF,10,0.618,0.7
+global_6k,TF-IDF+KMeans,10,0.56,0.5
+global_6k,LDA(sklearn)+BoW,10,0.509,6.1
+global_6k,NMF+TF-IDF,12,0.619,0.7
+global_6k,TF-IDF+KMeans,12,0.576,0.6
+global_6k,LDA(sklearn)+BoW,12,0.504,6.1
+global_6k,LDA(gensim)+BoW,10,0.484,3.3
+global_6k,Keyword rules (baseline),5,0.374,0.0
+global_6k,Majority bag-of-words (baseline),5,0.393,0.0
+periods_avg,LDA(sklearn)+BoW,10,0.513,2.8
+periods_avg,NMF+TF-IDF,10,0.669,0.4
+periods_avg,TF-IDF+KMeans,10,0.599,0.3
+channels_avg,LDA(sklearn)+BoW,8,0.53,2.8
+channels_avg,NMF+TF-IDF,8,0.747,0.3

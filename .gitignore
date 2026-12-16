@@ -1,33 +1,46 @@
 # Python
 .venv/
 venv/
+venv_nlp/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.mplconfig/
 
-# Large data files
+# Large data / caches (lean parquet коммитим)
+data/*.jsonl
+data/*.json
 *.h5
 *.hdf5
 *.pkl
 *.npy
+*.pt
+*.pth
 
-# Generated output / GIFs
+# Generated media
 *.gif
 *.mp4
+
+# Local CV dataset / checkpoints
+PJ_CV/data/
+PJ_CV/checkpoints/
 
 # IDE
 .idea/
 *.iml
 .vscode/
 
-# Jupyter checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Temp / scratch
+# Temp
 *.log
 *.tmp
+scripts/__pycache__/
+.ipython/
+.jupyter/
