@@ -1,0 +1,902 @@
+[
+  {
+    "fold": 1,
+    "model": "scratch",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8197712418300652,
+    "test_bal_acc": 0.8308823529411765,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 1,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.7185592185592186,
+    "test_bal_acc": 0.6642156862745098,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 1,
+    "model": "scratch",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8222222222222223,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_head",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8308823529411765,
+    "test_bal_acc": 0.8308823529411765,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8308823529411765,
+    "test_bal_acc": 0.8308823529411765,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_head",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_partial",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_partial",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_full",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_full",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.5519191919191919,
+    "test_bal_acc": 0.5,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.7654366543665437,
+    "test_bal_acc": 0.8308823529411765,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.8876678876678876,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 1,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.5987789987789988,
+    "test_bal_acc": 0.6666666666666666,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 1,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.6642335766423358,
+    "test_bal_acc": 0.6666666666666666,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "scratch",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.609802283486494,
+    "test_bal_acc": 0.7679012345679013,
+    "test_acc": 0.9571428571428572
+  },
+  {
+    "fold": 2,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "scratch",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_head",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.951141795007966,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.883226723525231,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_head",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_partial",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8864013266998342,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_partial",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_full",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8864013266998342,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_full",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.9320941759603469,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.9321033210332104,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.8197712418300652,
+    "test_bal_acc": 0.7222222222222222,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.887658876588766,
+    "test_bal_acc": 0.8333333333333334,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 2,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.7222222222222222,
+    "test_bal_acc": 0.7777777777777778,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 2,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.8283208020050125,
+    "test_bal_acc": 0.9901234567901235,
+    "test_acc": 0.9714285714285714
+  },
+  {
+    "fold": 3,
+    "model": "scratch",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 3,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.7879886282871359,
+    "test_bal_acc": 0.8839506172839506,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 3,
+    "model": "scratch",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_head",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_head",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_partial",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_partial",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_full",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_full",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.8209830648492359,
+    "test_bal_acc": 0.8864197530864196,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 4,
+    "model": "scratch",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8209830648492359,
+    "test_bal_acc": 0.8864197530864196,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8375245229177813,
+    "test_bal_acc": 0.9925925925925926,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 4,
+    "model": "scratch",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.7222222222222222,
+    "test_bal_acc": 0.7777777777777778,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_head",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.951141795007966,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8209830648492358,
+    "test_bal_acc": 0.8864197530864196,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_head",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.883226723525231,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_partial",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.7879886282871359,
+    "test_bal_acc": 0.8839506172839506,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.9320941759603469,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_partial",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.9320941759603469,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_full",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8864013266998342,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.9320941759603469,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_full",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.689237033103204,
+    "test_bal_acc": 0.7753086419753087,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 4,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.7844751283412994,
+    "test_bal_acc": 0.8308641975308642,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.6876497315159025,
+    "test_bal_acc": 0.7753086419753087,
+    "test_acc": 0.9785714285714285
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.8209830648492359,
+    "test_bal_acc": 0.8864197530864196,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 0.951141795007966,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.8666666666666667,
+    "test_bal_acc": 0.8888888888888888,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 4,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 0.8283208020050125,
+    "test_bal_acc": 0.9901234567901235,
+    "test_acc": 0.9714285714285714
+  },
+  {
+    "fold": 5,
+    "model": "scratch",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "scratch",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_head",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.8864013266998342,
+    "test_bal_acc": 0.9950617283950617,
+    "test_acc": 0.9857142857142858
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_head",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 0.9320941759603469,
+    "test_bal_acc": 0.9975308641975308,
+    "test_acc": 0.9928571428571429
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_partial",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_partial",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_full",
+    "batch_size": 8,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_full",
+    "batch_size": 32,
+    "use_aug": true,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_head",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_full",
+    "batch_size": 16,
+    "use_aug": false,
+    "apply_filters": true,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "scratch",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  },
+  {
+    "fold": 5,
+    "model": "resnet18_partial",
+    "batch_size": 16,
+    "use_aug": true,
+    "apply_filters": false,
+    "test_macro_f1": 1.0,
+    "test_bal_acc": 1.0,
+    "test_acc": 1.0
+  }
+]

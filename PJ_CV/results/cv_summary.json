@@ -1,0 +1,2204 @@
+{
+  "n_splits": 5,
+  "seed": 42,
+  "summary": [
+    {
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9772802653399669,
+      "test_macro_f1_std": 0.045439469320066324,
+      "test_bal_acc_mean": 0.9990123456790123,
+      "test_bal_acc_std": 0.0019753086419753265,
+      "test_acc_mean": 0.9971428571428571,
+      "test_acc_std": 0.005714285714285694,
+      "test_weighted_f1_mean": 0.9976083866382375,
+      "test_weighted_f1_std": 0.004783226723525269,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 2
+        },
+        {
+          "fold": 2,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 3
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8864013266998342,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9639524127256468,
+      "test_macro_f1_std": 0.04633046871765518,
+      "test_bal_acc_mean": 0.9661728395061729,
+      "test_bal_acc_std": 0.0664266369373207,
+      "test_acc_mean": 0.9971428571428571,
+      "test_acc_std": 0.0034992710611188135,
+      "test_weighted_f1_mean": 0.9970475801415791,
+      "test_weighted_f1_std": 0.0036644255125718246,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 2
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 3
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.9320941759603469,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 2
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9452937118529239,
+      "test_macro_f1_std": 0.050323485275130656,
+      "test_bal_acc_mean": 0.9328395061728395,
+      "test_bal_acc_std": 0.08125145233363679,
+      "test_acc_mean": 0.9957142857142858,
+      "test_acc_std": 0.0034992710611188135,
+      "test_weighted_f1_mean": 0.995342732889025,
+      "test_weighted_f1_std": 0.0038514737495155787,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.887658876588766,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 2
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.951141795007966,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 2
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9412326780656137,
+      "test_macro_f1_std": 0.050727452800938995,
+      "test_bal_acc_mean": 0.9651851851851851,
+      "test_bal_acc_std": 0.06595135219672708,
+      "test_acc_mean": 0.9942857142857143,
+      "test_acc_std": 0.005345224838248469,
+      "test_weighted_f1_mean": 0.9946559667798164,
+      "test_weighted_f1_std": 0.0047101145060356895,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8864013266998342,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.9320941759603469,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 3
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9412326780656137,
+      "test_macro_f1_std": 0.050727452800938995,
+      "test_bal_acc_mean": 0.9651851851851851,
+      "test_bal_acc_std": 0.06595135219672708,
+      "test_acc_mean": 0.9942857142857143,
+      "test_acc_std": 0.005345224838248469,
+      "test_weighted_f1_mean": 0.9946559667798164,
+      "test_weighted_f1_std": 0.0047101145060356895,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8864013266998342,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.9320941759603469,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 2
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9405977574306931,
+      "test_macro_f1_std": 0.05142483910881511,
+      "test_bal_acc_mean": 0.9651851851851851,
+      "test_bal_acc_std": 0.06595135219672708,
+      "test_acc_mean": 0.9942857142857143,
+      "test_acc_std": 0.005345224838248469,
+      "test_weighted_f1_mean": 0.9944246742628096,
+      "test_weighted_f1_std": 0.00504566314038348,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 5
+        },
+        {
+          "fold": 2,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 3
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 9
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.883226723525231,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 8
+        },
+        {
+          "fold": 5,
+          "macro_f1": 0.9320941759603469,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 17
+        }
+      ]
+    },
+    {
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9351313031910047,
+      "test_macro_f1_std": 0.08547231840552562,
+      "test_bal_acc_mean": 0.943456790123457,
+      "test_bal_acc_std": 0.07107680928522299,
+      "test_acc_mean": 0.9942857142857143,
+      "test_acc_std": 0.00832993127835044,
+      "test_weighted_f1_mean": 0.9948150847020785,
+      "test_weighted_f1_std": 0.006996029104000234,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.7879886282871359,
+          "bal_acc": 0.8839506172839506,
+          "acc": 0.9785714285714285,
+          "best_epoch": 1
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9281508613358602,
+      "test_macro_f1_std": 0.0879976985021265,
+      "test_bal_acc_mean": 0.9217283950617283,
+      "test_bal_acc_std": 0.10902178279412425,
+      "test_acc_mean": 0.9942857142857143,
+      "test_acc_std": 0.006998542122237627,
+      "test_weighted_f1_mean": 0.9942459441025481,
+      "test_weighted_f1_std": 0.007133910827239072,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8197712418300652,
+          "bal_acc": 0.7222222222222222,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8209830648492359,
+          "bal_acc": 0.8864197530864196,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 6
+        }
+      ]
+    },
+    {
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9239134539313886,
+      "test_macro_f1_std": 0.058879322430040175,
+      "test_bal_acc_mean": 0.9642011619462598,
+      "test_bal_acc_std": 0.06667769388092162,
+      "test_acc_mean": 0.9914285714285714,
+      "test_acc_std": 0.005345224838248469,
+      "test_weighted_f1_mean": 0.9920928718821489,
+      "test_weighted_f1_std": 0.0049558124159483725,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8308823529411765,
+          "bal_acc": 0.8308823529411765,
+          "acc": 0.9857142857142858,
+          "best_epoch": 3
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.951141795007966,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 8
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 5
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.951141795007966,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 11
+        },
+        {
+          "fold": 5,
+          "macro_f1": 0.8864013266998342,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 3
+        }
+      ]
+    },
+    {
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9070184282631286,
+      "test_macro_f1_std": 0.07881113665319615,
+      "test_bal_acc_mean": 0.9424727668845314,
+      "test_bal_acc_std": 0.07068058405601862,
+      "test_acc_mean": 0.9914285714285714,
+      "test_acc_std": 0.006998542122237627,
+      "test_weighted_f1_mean": 0.9918030102125741,
+      "test_weighted_f1_std": 0.006703186151887982,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8308823529411765,
+          "bal_acc": 0.8308823529411765,
+          "acc": 0.9857142857142858,
+          "best_epoch": 3
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.883226723525231,
+          "bal_acc": 0.9950617283950617,
+          "acc": 0.9857142857142858,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 4
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8209830648492358,
+          "bal_acc": 0.8864197530864196,
+          "acc": 0.9857142857142858,
+          "best_epoch": 3
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 5
+        }
+      ]
+    },
+    {
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.9017998193462876,
+      "test_macro_f1_std": 0.11453117356588038,
+      "test_bal_acc_mean": 0.9212345679012346,
+      "test_bal_acc_std": 0.09721122806738189,
+      "test_acc_mean": 0.9928571428571429,
+      "test_acc_std": 0.007824607964359527,
+      "test_weighted_f1_mean": 0.9929632921512901,
+      "test_weighted_f1_std": 0.007485758608690672,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8876678876678876,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.9320941759603469,
+          "bal_acc": 0.9975308641975308,
+          "acc": 0.9928571428571429,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 2
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.689237033103204,
+          "bal_acc": 0.7753086419753087,
+          "acc": 0.9785714285714285,
+          "best_epoch": 1
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 3
+        }
+      ]
+    },
+    {
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8770379413831314,
+      "test_macro_f1_std": 0.12774527236267974,
+      "test_bal_acc_mean": 0.8990159767610748,
+      "test_bal_acc_std": 0.08993753296865506,
+      "test_acc_mean": 0.9914285714285714,
+      "test_acc_std": 0.008329931278350433,
+      "test_weighted_f1_mean": 0.9914735351389627,
+      "test_weighted_f1_std": 0.008150649659683134,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.7654366543665437,
+          "bal_acc": 0.8308823529411765,
+          "acc": 0.9857142857142858,
+          "best_epoch": 4
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.9321033210332104,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 10
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 2
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.6876497315159025,
+          "bal_acc": 0.7753086419753087,
+          "acc": 0.9785714285714285,
+          "best_epoch": 3
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 7
+        }
+      ]
+    },
+    {
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8641750361304721,
+      "test_macro_f1_std": 0.1260511650497604,
+      "test_bal_acc_mean": 0.9293827160493826,
+      "test_bal_acc_std": 0.13143226343623068,
+      "test_acc_mean": 0.9857142857142858,
+      "test_acc_std": 0.012777531299998802,
+      "test_weighted_f1_mean": 0.9870673555630474,
+      "test_weighted_f1_std": 0.010559909901927312,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.6642335766423358,
+          "bal_acc": 0.6666666666666666,
+          "acc": 0.9857142857142858,
+          "best_epoch": 2
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8283208020050125,
+          "bal_acc": 0.9901234567901235,
+          "acc": 0.9714285714285714,
+          "best_epoch": 1
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 3
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8283208020050125,
+          "bal_acc": 0.9901234567901235,
+          "acc": 0.9714285714285714,
+          "best_epoch": 1
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 1
+        }
+      ]
+    },
+    {
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8555555555555557,
+      "test_macro_f1_std": 0.08944271909999159,
+      "test_bal_acc_mean": 0.8777777777777779,
+      "test_bal_acc_std": 0.07370277311900887,
+      "test_acc_mean": 0.9928571428571429,
+      "test_acc_std": 0.00451753951452624,
+      "test_weighted_f1_mean": 0.9925238095238097,
+      "test_weighted_f1_std": 0.0049017558980791335,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8222222222222223,
+          "bal_acc": 0.8333333333333334,
+          "acc": 0.9928571428571429,
+          "best_epoch": 9
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 15
+        },
+        {
+          "fold": 3,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 10
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.7222222222222222,
+          "bal_acc": 0.7777777777777778,
+          "acc": 0.9857142857142858,
+          "best_epoch": 4
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 17
+        }
+      ]
+    },
+    {
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8421478072861606,
+      "test_macro_f1_std": 0.09353846257193309,
+      "test_bal_acc_mean": 0.8859295570079884,
+      "test_bal_acc_std": 0.12129203061021829,
+      "test_acc_mean": 0.9857142857142858,
+      "test_acc_std": 0.009035079029052533,
+      "test_weighted_f1_mean": 0.9868030432389936,
+      "test_weighted_f1_std": 0.00834380329810104,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.7185592185592186,
+          "bal_acc": 0.6642156862745098,
+          "acc": 0.9785714285714285,
+          "best_epoch": 2
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 6
+        },
+        {
+          "fold": 3,
+          "macro_f1": 0.7879886282871359,
+          "bal_acc": 0.8839506172839506,
+          "acc": 0.9785714285714285,
+          "best_epoch": 9
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8375245229177813,
+          "bal_acc": 0.9925925925925926,
+          "acc": 0.9785714285714285,
+          "best_epoch": 10
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 7
+        }
+      ]
+    },
+    {
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8375335775335774,
+      "test_macro_f1_std": 0.15744197107539695,
+      "test_bal_acc_mean": 0.8666666666666668,
+      "test_bal_acc_std": 0.12957670877434002,
+      "test_acc_mean": 0.9928571428571429,
+      "test_acc_std": 0.006388765649999377,
+      "test_weighted_f1_mean": 0.9913359497645212,
+      "test_weighted_f1_std": 0.008291488119369013,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.5987789987789988,
+          "bal_acc": 0.6666666666666666,
+          "acc": 0.9857142857142858,
+          "best_epoch": 14
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.7222222222222222,
+          "bal_acc": 0.7777777777777778,
+          "acc": 0.9857142857142858,
+          "best_epoch": 12
+        },
+        {
+          "fold": 3,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 13
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 6
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 6
+        }
+      ]
+    },
+    {
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8234446513664924,
+      "test_macro_f1_std": 0.12546118797212524,
+      "test_bal_acc_mean": 0.8748184458968773,
+      "test_bal_acc_std": 0.07663505663173677,
+      "test_acc_mean": 0.9842857142857143,
+      "test_acc_std": 0.014568627181693663,
+      "test_weighted_f1_mean": 0.9860337451878944,
+      "test_weighted_f1_std": 0.011822928455868029,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.8197712418300652,
+          "bal_acc": 0.8308823529411765,
+          "acc": 0.9857142857142858,
+          "best_epoch": 11
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.609802283486494,
+          "bal_acc": 0.7679012345679013,
+          "acc": 0.9571428571428572,
+          "best_epoch": 3
+        },
+        {
+          "fold": 3,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 7
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.8209830648492359,
+          "bal_acc": 0.8864197530864196,
+          "acc": 0.9857142857142858,
+          "best_epoch": 5
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 6
+        }
+      ]
+    },
+    {
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "n_folds": 5,
+      "test_macro_f1_mean": 0.8048088103552787,
+      "test_macro_f1_std": 0.1459823408140809,
+      "test_bal_acc_mean": 0.8212345679012344,
+      "test_bal_acc_std": 0.1697454992692781,
+      "test_acc_mean": 0.9885714285714287,
+      "test_acc_std": 0.00728431359084684,
+      "test_weighted_f1_mean": 0.9873582020033428,
+      "test_weighted_f1_std": 0.009802843412102021,
+      "folds": [
+        {
+          "fold": 1,
+          "macro_f1": 0.5519191919191919,
+          "bal_acc": 0.5,
+          "acc": 0.9785714285714285,
+          "best_epoch": 2
+        },
+        {
+          "fold": 2,
+          "macro_f1": 0.8666666666666667,
+          "bal_acc": 0.8888888888888888,
+          "acc": 0.9928571428571429,
+          "best_epoch": 12
+        },
+        {
+          "fold": 3,
+          "macro_f1": 0.8209830648492359,
+          "bal_acc": 0.8864197530864196,
+          "acc": 0.9857142857142858,
+          "best_epoch": 9
+        },
+        {
+          "fold": 4,
+          "macro_f1": 0.7844751283412994,
+          "bal_acc": 0.8308641975308642,
+          "acc": 0.9857142857142858,
+          "best_epoch": 11
+        },
+        {
+          "fold": 5,
+          "macro_f1": 1.0,
+          "bal_acc": 1.0,
+          "acc": 1.0,
+          "best_epoch": 14
+        }
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "fold": 1,
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 11,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8308823529411765,
+        "macro_f1": 0.8197712418300652,
+        "weighted_f1": 0.9852380952380952
+      }
+    },
+    {
+      "fold": 1,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.6642156862745098,
+        "macro_f1": 0.7185592185592186,
+        "weighted_f1": 0.9774201988487704
+      }
+    },
+    {
+      "fold": 1,
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 9,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8222222222222223,
+        "weighted_f1": 0.9923809523809524
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8308823529411765,
+        "macro_f1": 0.8308823529411765,
+        "weighted_f1": 0.9857142857142858
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8308823529411765,
+        "macro_f1": 0.8308823529411765,
+        "weighted_f1": 0.9857142857142858
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 5,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.5519191919191919,
+        "weighted_f1": 0.9703549783549785
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 4,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8308823529411765,
+        "macro_f1": 0.7654366543665437,
+        "weighted_f1": 0.9864153927253558
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8876678876678876,
+        "weighted_f1": 0.991679748822606
+      }
+    },
+    {
+      "fold": 1,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 14,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.6666666666666666,
+        "macro_f1": 0.5987789987789988,
+        "weighted_f1": 0.9792987964416535
+      }
+    },
+    {
+      "fold": 1,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.6666666666666666,
+        "macro_f1": 0.6642335766423358,
+        "weighted_f1": 0.9786235662148071
+      }
+    },
+    {
+      "fold": 2,
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9571428571428572,
+        "balanced_accuracy": 0.7679012345679013,
+        "macro_f1": 0.609802283486494,
+        "weighted_f1": 0.9647058121494212
+      }
+    },
+    {
+      "fold": 2,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 6,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 2,
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 15,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 8,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.951141795007966,
+        "weighted_f1": 0.9933540702526363
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.883226723525231,
+        "weighted_f1": 0.9868854706061528
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.8864013266998342,
+        "weighted_f1": 0.9880419331911868
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.8864013266998342,
+        "weighted_f1": 0.9880419331911868
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.9320941759603469,
+        "weighted_f1": 0.9935581518852893
+      }
+    },
+    {
+      "fold": 2,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 12,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 10,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.9321033210332104,
+        "weighted_f1": 0.9921560358460728
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.7222222222222222,
+        "macro_f1": 0.8197712418300652,
+        "weighted_f1": 0.9838620448179273
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.887658876588766,
+        "weighted_f1": 0.9916798453698823
+      }
+    },
+    {
+      "fold": 2,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 12,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.7777777777777778,
+        "macro_f1": 0.7222222222222222,
+        "weighted_f1": 0.9845238095238096
+      }
+    },
+    {
+      "fold": 2,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9714285714285714,
+        "balanced_accuracy": 0.9901234567901235,
+        "macro_f1": 0.8283208020050125,
+        "weighted_f1": 0.9783566058002149
+      }
+    },
+    {
+      "fold": 3,
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 7,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 3,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 9,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.8839506172839506,
+        "macro_f1": 0.7879886282871359,
+        "weighted_f1": 0.9823956746877854
+      }
+    },
+    {
+      "fold": 3,
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 10,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 5,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 4,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 9,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 9,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8864197530864196,
+        "macro_f1": 0.8209830648492359,
+        "weighted_f1": 0.9873676756948133
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 13,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 3,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 4,
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 5,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8864197530864196,
+        "macro_f1": 0.8209830648492359,
+        "weighted_f1": 0.9873676756948133
+      }
+    },
+    {
+      "fold": 4,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 10,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.9925925925925926,
+        "macro_f1": 0.8375245229177813,
+        "weighted_f1": 0.981342199801269
+      }
+    },
+    {
+      "fold": 4,
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 4,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.7777777777777778,
+        "macro_f1": 0.7222222222222222,
+        "weighted_f1": 0.9845238095238096
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 11,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.951141795007966,
+        "weighted_f1": 0.9933540702526363
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8864197530864196,
+        "macro_f1": 0.8209830648492358,
+        "weighted_f1": 0.9864152947424322
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 8,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.883226723525231,
+        "weighted_f1": 0.9868854706061528
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.8839506172839506,
+        "macro_f1": 0.7879886282871359,
+        "weighted_f1": 0.9823956746877854
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.9320941759603469,
+        "weighted_f1": 0.9935581518852893
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.9320941759603469,
+        "weighted_f1": 0.9935581518852893
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.8864013266998342,
+        "weighted_f1": 0.9880419331911868
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.9320941759603469,
+        "weighted_f1": 0.9935581518852893
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.7753086419753087,
+        "macro_f1": 0.689237033103204,
+        "weighted_f1": 0.9795785600485546
+      }
+    },
+    {
+      "fold": 4,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 11,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8308641975308642,
+        "macro_f1": 0.7844751283412994,
+        "weighted_f1": 0.9862112131097792
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.7753086419753087,
+        "macro_f1": 0.6876497315159025,
+        "weighted_f1": 0.9787962471233845
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.8864197530864196,
+        "macro_f1": 0.8209830648492359,
+        "weighted_f1": 0.9873676756948133
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 2,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.951141795007966,
+        "weighted_f1": 0.9933540702526363
+      }
+    },
+    {
+      "fold": 4,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 6,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.8888888888888888,
+        "macro_f1": 0.8666666666666667,
+        "weighted_f1": 0.9928571428571429
+      }
+    },
+    {
+      "fold": 4,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 0.9714285714285714,
+        "balanced_accuracy": 0.9901234567901235,
+        "macro_f1": 0.8283208020050125,
+        "weighted_f1": 0.9783566058002149
+      }
+    },
+    {
+      "fold": 5,
+      "model": "scratch",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 6,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 7,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "scratch",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 17,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_head",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 0.9857142857142858,
+        "balanced_accuracy": 0.9950617283950617,
+        "macro_f1": 0.8864013266998342,
+        "weighted_f1": 0.9880419331911868
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 5,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_head",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 17,
+      "test": {
+        "accuracy": 0.9928571428571429,
+        "balanced_accuracy": 0.9975308641975308,
+        "macro_f1": 0.9320941759603469,
+        "weighted_f1": 0.9935581518852893
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_partial",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_partial",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_full",
+      "batch_size": 8,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_full",
+      "batch_size": 32,
+      "use_aug": true,
+      "apply_filters": true,
+      "best_epoch": 3,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 14,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_head",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 7,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 6,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_full",
+      "batch_size": 16,
+      "use_aug": false,
+      "apply_filters": true,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "scratch",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 6,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    },
+    {
+      "fold": 5,
+      "model": "resnet18_partial",
+      "batch_size": 16,
+      "use_aug": true,
+      "apply_filters": false,
+      "best_epoch": 1,
+      "test": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    }
+  ]
+}
